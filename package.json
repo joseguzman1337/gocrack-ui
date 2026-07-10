@@ -45,6 +45,12 @@
     "vuex-router-sync": "^5.0.0",
     "@snyk/protect": "latest"
   },
+  "resolutions": {
+    "set-value": "2.0.1",
+    "kind-of": "6.0.3",
+    "serialize-javascript": "2.1.1",
+    "minimist": "0.2.1"
+  },
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^5.9.0",
     "@vue/cli-plugin-babel": "^3.8.0",
